@@ -1,0 +1,225 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type:none;
+}
+
+body {
+    font-family:"Montserrat";
+    padding-top:70px;
+    height:2000px;
+    background-color: #E8E8E8
+}
+
+.navbar {
+    background-color: rgb(67, 87, 233);
+    position:fixed;
+    top: 0;
+    right:0;
+    left:0;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    z-index: 999;   
+    height:70px;
+
+}
+
+.img-navbar {
+    width: auto;
+    height: auto,
+}
+
+.navbar-links a {
+    display:inline-block;
+    position: relative;
+    right: 15px;
+    font-size: 16px;
+    font-weight:600;
+    top: 8px;
+    align-content: center; 
+    padding: 20px;
+    color: black;
+}
+
+.navbar-links a:hover {
+    color:white;
+}
+    
+ .navbar-member a {
+    position:relative;
+    font-weight:600;
+    background-color: white;
+    border-radius: 6px;
+    
+}
+
+
+.dropdown {
+    display:inline-block;
+}
+
+
+
+.dropdown-content {
+    display:none;
+    position: absolute;
+    background-color: rgb(67, 87, 233);
+   min-width: 160px;
+   box-shadow: 0px 8px 16px 0px rgba(243, 239, 239, 0.2);
+   z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+    display:block;
+}
+
+.dropdown-content a {
+    display: block; 
+    color: black;
+}
+
+.hamburger {
+    display: none;
+}
+.menu-bars {
+    display:none;
+
+}
+
+
+.container-article {
+    position: absolute;
+    right: 0;
+    margin: 25px;
+    padding: 13px;
+    display:block;
+    line-height: 32px;
+    border: solid black 1px;
+    
+}
+
+.main-article {
+    position: relative;
+    right: 700px;
+}
+
+.container-article .search-box {
+    display:flex;
+    justify-content: right;
+    gap: 12px;
+    position: relative;
+    bottom:15px;
+   
+}
+
+.search-box, #search {
+    height: 24px;;
+    position: relative;
+    left:10px;
+}
+
+.search-box a {
+    position: relative;
+    bottom: 7px;
+    
+}
+
+#search-2 {
+    text-decoration: none;
+}
+
+.container-article a {
+    display: flex;
+    justify-content: left;
+    color:black;
+    margin: 12px;
+    /* text-decoration-line: underline; */
+}
+
+.container-article a:hover {
+    text-decoration-line: underline;
+    color:rgb(65, 65, 169);
+}
+
+#bg-content {
+    width: auto;
+    height: 300px;   
+    border-radius: 15px;
+    margin-top: 30px;
+}
+
+/* CONTACT-PAGES */
+
+.container-button {
+    background-color: green;
+}
+
+.button-navbar3 {
+    color: black;
+    font-weight: 800;
+    border-radius:7px;
+}
+
+
+.container-navbar3 {
+    background-color: green;
+    color: whitesmoke;
+    font-size: 40px;
+    font-weight: 700;
+    display:flex;
+    justify-content: center;
+    border: 2px solid black;
+}
+
+.container-content {
+    background-color: black;
+}
+
+.spiner {
+    background-color: red;  
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 25px solid yellow;
+    border-top: 20px solid green;
+    animation: ani 2.5s linear infinite;         
+}   
+@keyframes ani{
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.container-footer3{
+    background-color: green;
+    height: 8%;
+}
+     
+/* mobiles */
+@media (max-width:768px) {
+    .navbar-links {
+        display:none;
+    }
+
+    .navbar-member {
+        display:none;
+    }
+
+    .hamburger {
+        display: flex;
+        align-items: center;
+    }
+
+    .menu-bars.show {
+         background-color: white;
+         display: block;
+         margin-left: 10px;
+    }
+
+    .menu-bars a {
+        display: block;
+    }
+}
